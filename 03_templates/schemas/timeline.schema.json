@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VIDEO PRODUCTION Unified Timeline Schema",
+  "type": "object",
+  "required": ["schema_version", "project_id", "mode", "platform_blueprint", "canvas", "scenes"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "project_id": { "type": "string" },
+    "mode": { "enum": ["MODE_A", "MODE_B", "MODE_C"] },
+    "platform_blueprint": { "type": "string" },
+    "canvas": {
+      "type": "object",
+      "required": ["width", "height", "fps", "aspect", "upscaling_allowed"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 320 },
+        "height": { "type": "integer", "minimum": 320 },
+        "fps": { "type": "number", "minimum": 1 },
+        "aspect": { "enum": ["16:9", "9:16", "1:1", "4:5"] },
+        "upscaling_allowed": { "const": false }
+      }
+    },
+    "color_preset": { "type": "string" },
+    "audio": { "type": "object" },
+    "subtitles": { "type": "object" },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "scene_id", "script_segment", "source_media", "source_type",
+          "source_in_sec", "source_out_sec", "timeline_start_sec",
+          "timeline_end_sec", "duration_sec", "aspect_ratio",
+          "crop_and_framing", "camera_movement", "transition_out",
+          "graphics", "audio_refs", "subtitle_refs"
+        ],
+        "properties": {
+          "scene_id": { "type": "string" },
+          "source_type": { "enum": ["video", "image", "flow_clip", "graphic_card"] },
+          "duration_sec": { "type": "number", "exclusiveMinimum": 0 }
+        }
+      }
+    }
+  }
+}

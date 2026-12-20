@@ -1,0 +1,25 @@
+# Workspace-local tools, caches & accidental virtualenvs
+.venv/
+08_tools/ffmpeg/downloads/
+08_tools/ffmpeg/bin/
+08_tools/models/
+08_tools/blender/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets (never commit credentials)
+.env
+.env.local
+
+# Heavy media working cache & temporary test artifacts
+04_working/cache/
+04_working/proxies/
+04_working/previews/
+10_logs/**/*.log
+
+# OS noise
+Thumbs.db
+Desktop.ini
+.DS_Store

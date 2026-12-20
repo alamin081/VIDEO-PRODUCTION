@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: HookTop,Nirmala UI,38,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&HBB4A2A1B,1,0,0,0,100,100,0,0,3,12,0,8,48,120,160,1
+Style: StoryCard,Nirmala UI,31,&H00FFFFFF,&H00FFFFFF,&H00382419,&HBB382419,1,0,0,0,100,100,0,0,3,10,0,2,48,120,295,1
+Style: NoteBadge,Nirmala UI,24,&H00F2F8FF,&H00F2F8FF,&H004A2A1B,&H994A2A1B,0,0,0,0,100,100,0,0,3,8,0,8,48,120,160,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.20,HookTop,,0,0,0,,শীতে নবজাতকের নিরাপদ যত্ন
+Dialogue: 0,0:00:03.20,0:00:07.60,StoryCard,,0,0,0,,শীতের যত্নে একটু সচেতনতা,\Nনবজাতকের নিরাপদ শৈশব।
+Dialogue: 0,0:00:07.80,0:00:11.30,StoryCard,,0,0,0,,আবহাওয়া অনুযায়ী নরম ও\Nস্তরে স্তরে পোশাক পরান।
+Dialogue: 0,0:00:11.30,0:00:14.20,StoryCard,,0,0,0,,বুক বা ঘাড়ের পেছনে হাত দিয়ে উষ্ণতা বুঝুন।\Nঘরে বাড়তি কাপড় ও টুপি খুলে দিন।
+Dialogue: 0,0:00:14.40,0:00:19.80,StoryCard,,0,0,0,,নিজে থেকে ওষুধ নয়;\Nআপনার সচেতনতাই শিশুর প্রথম সুরক্ষা।

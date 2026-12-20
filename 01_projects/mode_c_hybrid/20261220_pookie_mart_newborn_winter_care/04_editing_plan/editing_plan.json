@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "mode": "MODE_B",
+  "aspect": "9:16",
+  "summary": {
+    "video_shots": 0,
+    "image_shots": 7,
+    "graphic_card_shots": 0,
+    "missing_coverage_count": 0,
+    "low_confidence_count": 5,
+    "requires_human_approval_before_render": true
+  },
+  "ai_i2v_note": "No automated AI video API is installed or enabled. Use manual Google Flow prompt sheet for optional hero clips.",
+  "shot_sequence": [
+    {
+      "shot_id": "SH001",
+      "source_type": "image",
+      "asset_name": "SH001_alt_upright.jpg",
+      "duration_sec": 12.0,
+      "motion_type": "ken_burns",
+      "transition_out": "crossfade",
+      "confidence": 0.35,
+      "coverage_status": "MATCHED_LOW_CONFIDENCE"
+    },
+    {
+      "shot_id": "SH002",
+      "source_type": "image",
+      "asset_name": "SH001_opening.jpg",
+      "duration_sec": 12.0,
+      "motion_type": "ken_burns",
+      "transition_out": "crossfade",
+      "confidence": 0.79,
+      "coverage_status": "MATCHED"
+    },
+    {
+      "shot_id": "SH003",
+      "source_type": "image",
+      "asset_name": "SH002A_clothing_layers.jpg",
+      "duration_sec": 12.0,
+      "motion_type": "ken_burns",
+      "transition_out": "crossfade",
+      "confidence": 0.79,
+      "coverage_status": "MATCHED"
+    },
+    {
+      "shot_id": "SH004",
+      "source_type": "image",
+      "asset_name": "SH001_alt_upright.jpg",
+      "duration_sec": 12.0,
+      "motion_type": "ken_burns",
+      "transition_out": "crossfade",
+      "confidence": 0.17,
+      "coverage_status": "MATCHED_LOW_CONFIDENCE"
+    },
+    {
+      "shot_id": "SH005",
+      "source_type": "image",
+      "asset_name": "SH001_opening.jpg",
+      "duration_sec": 12.0,
+      "motion_type": "ken_burns",
+      "transition_out": "crossfade",
+      "confidence": 0.17,
+      "coverage_status": "MATCHED_LOW_CONFIDENCE"
+    },
+    {
+      "shot_id": "SH006",
+      "source_type": "image",
+      "asset_name": "SH002A_clothing_layers.jpg",
+      "duration_sec": 12.0,
+      "motion_type": "ken_burns",
+      "transition_out": "crossfade",
+      "confidence": 0.17,
+      "coverage_status": "MATCHED_LOW_CONFIDENCE"
+    },
+    {
+      "shot_id": "SH007",
+      "source_type": "image",
+      "asset_name": "SH001_alt_upright.jpg",
+      "duration_sec": 12.0,
+      "motion_type": "ken_burns",
+      "transition_out": "cut",
+      "confidence": 0.0,
+      "coverage_status": "MATCHED_LOW_CONFIDENCE"
+    }
+  ]
+}

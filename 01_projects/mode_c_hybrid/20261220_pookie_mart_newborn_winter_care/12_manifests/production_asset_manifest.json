@@ -1,0 +1,117 @@
+{
+  "project_id": "20261220_pookie_mart_newborn_winter_care",
+  "brand": "Pookie Mart BD",
+  "mode_executed": "MODE_C_HYBRID (zero-upscale framed SH001 image + 4 native 1080p Flow clips + 1080p branded End Card)",
+  "export_spec": {
+    "width": 1080,
+    "height": 1920,
+    "aspect": "9:16",
+    "fps": 25.0,
+    "cfr": true,
+    "codec": "H.264 High",
+    "pix_fmt": "yuv420p",
+    "color": "bt709",
+    "audio": "AAC-LC 48kHz stereo (intentional silent track)",
+    "duration_sec": 28.08
+  },
+  "assets": [
+    {
+      "rel_path": "01_input_immutable/brand_overrides/pookie_mart_bd_logo.jpg",
+      "size_bytes": 214554,
+      "sha256": "41cf73aa41fbc0479bb9262b7a5a3125a38165f0b716d5b8fc2055701e39f362"
+    },
+    {
+      "rel_path": "01_input_immutable/scripts/script_locked.md",
+      "size_bytes": 6380,
+      "sha256": "1af74d5e847d9efde85860acd26748a40dd76dd9fe7b319deef81b1d1109f4b0"
+    },
+    {
+      "rel_path": "01_input_immutable/images_and_photos/SH001_opening.jpg",
+      "size_bytes": 704116,
+      "sha256": "cc10ce6230afea27476dc64ce7bc15e99697503da18d90694cc16a01c64cb372"
+    },
+    {
+      "rel_path": "01_input_immutable/images_and_photos/SH001_alt_upright.jpg",
+      "size_bytes": 686971,
+      "sha256": "0be93c43e42311f491e8c29f62905b9b74199a6f3a2ed295a08bed39f4de5a9a"
+    },
+    {
+      "rel_path": "01_input_immutable/images_and_photos/SH002A_clothing_layers.jpg",
+      "size_bytes": 622182,
+      "sha256": "2c4758cec02939d1899a89a38eee4d121c8534ad4bbf31dd81eb4e4b646a95e9"
+    },
+    {
+      "rel_path": "06_working/ai_i2v_and_depth/flow_clips/SH002_Mother_dressing_newborn_baby_9af8c0a3_1080p.mp4",
+      "size_bytes": 2768807,
+      "sha256": "395ca4dbc98b50b3a23546a4e28a271a5d3d99b1f78086f27783384123c69b9d"
+    },
+    {
+      "rel_path": "06_working/ai_i2v_and_depth/flow_clips/SH003A_Newborn_sleeping_safely_in_crib_eeed6163_1080p.mp4",
+      "size_bytes": 1768147,
+      "sha256": "7c6ec429d2ac445a6eab04fe06e6a65737de0ad9a1a640c7cc788ad5f0271eea"
+    },
+    {
+      "rel_path": "06_working/ai_i2v_and_depth/flow_clips/SH004_Mother_bathing_and_moisturizing_e9e9df47_1080p.mp4",
+      "size_bytes": 1944281,
+      "sha256": "308a3be38095286f167bfe662d8318bb1cb8dee1f08b118fdd7a8d7f1c2b1403"
+    },
+    {
+      "rel_path": "06_working/ai_i2v_and_depth/flow_clips/SH005_Pediatrician_examining_newborn_baby_1a126fc2_1080p.mp4",
+      "size_bytes": 1995907,
+      "sha256": "22d4567738a4e955b6b192018adff69028ebf53530d51e1612ae00f42d497bc0"
+    },
+    {
+      "rel_path": "06_working/graphics/SH001_framed_1080p.png",
+      "size_bytes": 1736220,
+      "sha256": "a14f9fdbad379433714fca43f0bd40dd4fc9ed28c2312f048e022ec42c83b389"
+    },
+    {
+      "rel_path": "06_working/graphics/SH006B_end_card_v2.png",
+      "size_bytes": 466310,
+      "sha256": "a55f4f452618a88289ce9bf242ce614846ae716fb03a7f1373cbac35232da123"
+    },
+    {
+      "rel_path": "08_subtitles/pookie_mart_newborn_winter_care_28s_bn.ass",
+      "size_bytes": 2329,
+      "sha256": "fe84b95f29550e76b02aaf2019617e6adaea48d4f1876737e3d24555a324d176"
+    },
+    {
+      "rel_path": "08_subtitles/pookie_mart_newborn_winter_care_28s_bn.srt",
+      "size_bytes": 1399,
+      "sha256": "ab20a4daf9e3221ddb2cfefd420eb395049e0c113288716ee422ef8fcb56153d"
+    },
+    {
+      "rel_path": "10_exports/pookie_mart_newborn_winter_care_final.mp4",
+      "size_bytes": 16853164,
+      "sha256": "8cbae28e4b160dd5f926dbac53fc9468d6ef946de9e0ac8c10249818e3e15a56"
+    },
+    {
+      "rel_path": "10_exports/pookie_mart_newborn_winter_care_silent_master.mp4",
+      "size_bytes": 17427866,
+      "sha256": "180c21cc64f54d26ea75bef3c19fba7a0ebef85860ea2450b45df245c3b06e1a"
+    }
+  ],
+  "missing_or_unavailable_assets": [
+    {
+      "asset": "SH001.mp4",
+      "status": "MISSING_VIDEO_CLIP",
+      "handling": "Used approved native 756x1344 SH001_opening.jpg centered inside zero-upscale 1080x1920 warm cream blurred canvas."
+    },
+    {
+      "asset": "SH006A.mp4",
+      "status": "MISSING_VIDEO_CLIP",
+      "handling": "Not fabricated; transitions smoothly from SH005 to branded SH006B_end_card_v2.png."
+    },
+    {
+      "asset": "bengali_female_voiceover.wav",
+      "status": "MISSING_AUDIO_DEPENDENCY",
+      "handling": "No local Bengali TTS installed and paid APIs prohibited; silent master exported."
+    },
+    {
+      "asset": "background_music.wav",
+      "status": "MISSING_AUDIO_DEPENDENCY",
+      "handling": "Silent master prepared for adding Meta Sound Collection music during Facebook/Instagram upload."
+    }
+  ],
+  "stray_audio_removed": "SH005 English AI speech ('You are doing a great job.') stripped cleanly."
+}

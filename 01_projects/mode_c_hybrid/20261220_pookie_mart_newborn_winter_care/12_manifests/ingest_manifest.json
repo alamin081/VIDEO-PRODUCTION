@@ -1,0 +1,32 @@
+{
+  "created_at_utc": "2026-12-20T15:18:54.949192+00:00",
+  "immutable_root": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\01_input_immutable",
+  "file_count": 5,
+  "files": [
+    {
+      "relative_path": "brand_overrides/pookie_mart_bd_logo.jpg",
+      "size_bytes": 214554,
+      "sha256": "41cf73aa41fbc0479bb9262b7a5a3125a38165f0b716d5b8fc2055701e39f362"
+    },
+    {
+      "relative_path": "images_and_photos/SH001_alt_upright.jpg",
+      "size_bytes": 686971,
+      "sha256": "0be93c43e42311f491e8c29f62905b9b74199a6f3a2ed295a08bed39f4de5a9a"
+    },
+    {
+      "relative_path": "images_and_photos/SH001_opening.jpg",
+      "size_bytes": 704116,
+      "sha256": "cc10ce6230afea27476dc64ce7bc15e99697503da18d90694cc16a01c64cb372"
+    },
+    {
+      "relative_path": "images_and_photos/SH002A_clothing_layers.jpg",
+      "size_bytes": 622182,
+      "sha256": "2c4758cec02939d1899a89a38eee4d121c8534ad4bbf31dd81eb4e4b646a95e9"
+    },
+    {
+      "relative_path": "scripts/script_locked.md",
+      "size_bytes": 6380,
+      "sha256": "1af74d5e847d9efde85860acd26748a40dd76dd9fe7b319deef81b1d1109f4b0"
+    }
+  ]
+}

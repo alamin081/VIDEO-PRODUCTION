@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "presets": {
+    "neutral_clean": {
+      "description": "Balanced Rec.709 clean broadcast baseline with gentle contrast.",
+      "ffmpeg_filter": "eq=contrast=1.03:brightness=0.0:saturation=1.02"
+    },
+    "warm_cinematic": {
+      "description": "Subtle warm highlight / cool shadow filmic roll-off.",
+      "ffmpeg_filter": "eq=contrast=1.06:brightness=0.01:saturation=1.04,colorbalance=rs=0.02:gs=0.0:bs=-0.02:rh=0.02:gh=0.01:bh=-0.01"
+    },
+    "crisp_commercial": {
+      "description": "Clean punchy commercial look preserving brand/product accuracy.",
+      "ffmpeg_filter": "eq=contrast=1.07:brightness=0.01:saturation=1.06"
+    },
+    "documentary_soft": {
+      "description": "Restrained natural documentary tone.",
+      "ffmpeg_filter": "eq=contrast=1.01:brightness=0.0:saturation=0.96"
+    }
+  }
+}

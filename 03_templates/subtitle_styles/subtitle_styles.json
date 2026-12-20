@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "styles": {
+    "clean_16x9": {
+      "aspect": "16:9",
+      "font_en": "Segoe UI",
+      "font_bn": "Nirmala UI",
+      "font_size": 52,
+      "wrap_style": 0,
+      "margin_l": 192,
+      "margin_r": 192,
+      "margin_v": 96
+    },
+    "safe_vertical_9x16": {
+      "aspect": "9:16",
+      "font_en": "Segoe UI",
+      "font_bn": "Nirmala UI",
+      "font_size": 52,
+      "wrap_style": 0,
+      "margin_l": 70,
+      "margin_r": 190,
+      "margin_v": 440
+    },
+    "feed_4x5_1x1": {
+      "aspect": "4:5",
+      "font_en": "Segoe UI",
+      "font_bn": "Nirmala UI",
+      "font_size": 48,
+      "wrap_style": 0,
+      "margin_l": 90,
+      "margin_r": 90,
+      "margin_v": 130
+    }
+  }
+}

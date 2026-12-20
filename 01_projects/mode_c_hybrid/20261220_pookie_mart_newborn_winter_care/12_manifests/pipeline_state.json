@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "project_id": "20261220_pookie_mart_newborn_winter_care",
+  "project_root": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care",
+  "mode": "MODE_B",
+  "platform_blueprint": "instagram_reels",
+  "current_state": "APPROVED",
+  "completed_stages": [
+    "CREATED",
+    "INPUT_VALIDATED",
+    "ANALYZED",
+    "STORYBOARD_READY",
+    "APPROVED"
+  ],
+  "approvals": {
+    "plan_approved": true,
+    "plan_approved_at": "2026-12-20T15:19:40.519170+00:00",
+    "final_approved": false,
+    "final_approved_at": null
+  },
+  "artifacts": {
+    "primary_script": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\01_input_immutable\\scripts\\script_locked.md",
+    "ingest_manifest": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\12_manifests\\ingest_manifest.json",
+    "input_counts": {
+      "videos": 0,
+      "images": 3,
+      "scripts": 1,
+      "hashed_files": 5
+    },
+    "script_breakdown": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\02_analysis\\script_breakdown.json",
+    "image_audit": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\02_analysis\\image_audit.json",
+    "storyboard": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\03_storyboard\\storyboard.json",
+    "editing_plan": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\04_editing_plan\\editing_plan.json",
+    "google_flow_prompts": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\06_working\\ai_i2v_and_depth\\google_flow_prompts.md"
+  },
+  "history": [
+    {
+      "at_utc": "2026-12-20T15:18:54.889996+00:00",
+      "state": "CREATED",
+      "note": "Project scaffolded for blueprint=instagram_reels"
+    },
+    {
+      "at_utc": "2026-12-20T15:18:54.958498+00:00",
+      "state": "INPUT_VALIDATED",
+      "note": "Detected MODE_B (0 video, 3 image, 1 script)."
+    },
+    {
+      "at_utc": "2026-12-20T15:19:08.697352+00:00",
+      "state": "ANALYZED",
+      "note": "Script (7 scenes) and media analysis completed."
+    },
+    {
+      "at_utc": "2026-12-20T15:19:08.716870+00:00",
+      "state": "STORYBOARD_READY",
+      "note": "Storyboard ready (7 shots; missing=0; low_conf=5)."
+    },
+    {
+      "at_utc": "2026-12-20T15:19:08.718081+00:00",
+      "state": "APPROVAL_PENDING",
+      "note": "Awaiting human approval of storyboard & editing plan before editing/rendering."
+    },
+    {
+      "at_utc": "2026-12-20T15:19:40.519189+00:00",
+      "state": "APPROVED",
+      "note": "User approved 19-point production plan in chat"
+    }
+  ],
+  "errors": [],
+  "updated_at_utc": "2026-12-20T15:19:40.519733+00:00"
+}

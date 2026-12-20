@@ -1,0 +1,25 @@
+{
+  "workspace_root": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION",
+  "ffmpeg_bin": "08_tools\\ffmpeg\\bin\\ffmpeg.exe",
+  "ffprobe_bin": "08_tools\\ffmpeg\\bin\\ffprobe.exe",
+  "python_env": {
+    "type": "conda",
+    "env_name": "video-production",
+    "env_path": "C:\\Users\\md_alamin\\.conda\\envs\\video-production",
+    "python_exe": "C:\\Users\\md_alamin\\.conda\\envs\\video-production\\python.exe",
+    "activate_command": "conda activate video-production",
+    "deactivate_command": "conda deactivate"
+  },
+  "export_profiles_path": "03_templates\\export_profiles\\platform_profiles.json",
+  "defaults": {
+    "prefer_nvenc": true,
+    "allow_auto_upscale": false,
+    "max_upscale_tolerance": 1.05,
+    "default_fps_mode_b": 30,
+    "default_subtitle_font_en": "Segoe UI",
+    "default_subtitle_font_bn": "Nirmala UI",
+    "audio_sample_rate": 48000,
+    "target_lufs": -14.0,
+    "true_peak_dbtp": -1.0
+  }
+}

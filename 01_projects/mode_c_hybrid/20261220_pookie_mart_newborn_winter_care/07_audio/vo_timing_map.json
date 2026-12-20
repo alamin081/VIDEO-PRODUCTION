@@ -1,0 +1,79 @@
+{
+  "engine": "edge-tts",
+  "voice_id": "bn-BD-NabanitaNeural",
+  "sample_rate_hz": 48000,
+  "segments": [
+    {
+      "scene_id": "S01",
+      "voice_id": "bn-BD-NabanitaNeural",
+      "rate": "-4%",
+      "text": "শীতের যত্নে একটু সচেতনতা, নবজাতকের নিরাপদ শৈশব।",
+      "target_start_sec": 0.25,
+      "target_end_sec": 4.6,
+      "window_sec": 4.35,
+      "actual_dur_sec": 3.216,
+      "fits_window": true,
+      "file": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\07_audio\\vo_generated\\S01.wav"
+    },
+    {
+      "scene_id": "S02",
+      "voice_id": "bn-BD-NabanitaNeural",
+      "rate": "+4%",
+      "text": "নরম, স্তরে স্তরে পোশাক পরান। বুক বা ঘাড়ে উষ্ণতা দেখুন, ঘরে টুপি খুলে দিন।",
+      "target_start_sec": 4.85,
+      "target_end_sec": 9.05,
+      "window_sec": 4.2,
+      "actual_dur_sec": 5.386,
+      "fits_window": false,
+      "file": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\07_audio\\vo_generated\\S02.wav"
+    },
+    {
+      "scene_id": "S03",
+      "voice_id": "bn-BD-NabanitaNeural",
+      "rate": "+2%",
+      "text": "চিত করে সমতল ও শক্ত বিছানায় শোয়ান। বালিশ, পুতুল ও ঢিলেঢালা কম্বল নয়।",
+      "target_start_sec": 9.3,
+      "target_end_sec": 13.5,
+      "window_sec": 4.2,
+      "actual_dur_sec": 5.297,
+      "fits_window": false,
+      "file": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\07_audio\\vo_generated\\S03.wav"
+    },
+    {
+      "scene_id": "S04",
+      "voice_id": "bn-BD-NabanitaNeural",
+      "rate": "+4%",
+      "text": "কুসুম গরম পানিতে সংক্ষিপ্ত গোসল করিয়ে দ্রুত শুকান। আগুন ও হিটার থেকে দূরে রাখুন।",
+      "target_start_sec": 13.75,
+      "target_end_sec": 17.95,
+      "window_sec": 4.2,
+      "actual_dur_sec": 5.51,
+      "fits_window": false,
+      "file": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\07_audio\\vo_generated\\S04.wav"
+    },
+    {
+      "scene_id": "S05",
+      "voice_id": "bn-BD-NabanitaNeural",
+      "rate": "+10%",
+      "text": "ঠান্ডা শরীর, শ্বাসকষ্ট, নীলচে ঠোঁট, খিঁচুনি বা তিন মাসের নিচে জ্বর আটত্রিশ ডিগ্রি হলেই দ্রুত ডাক্তার দেখান।",
+      "target_start_sec": 18.15,
+      "target_end_sec": 22.45,
+      "window_sec": 4.3,
+      "actual_dur_sec": 6.007,
+      "fits_window": false,
+      "file": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\07_audio\\vo_generated\\S05.wav"
+    },
+    {
+      "scene_id": "S06",
+      "voice_id": "bn-BD-NabanitaNeural",
+      "rate": "-4%",
+      "text": "নবজাতকের শীতকালীন যত্নে সচেতন হোন। সুস্থ থাকুক প্রতিটি ছোট্ট প্রাণ।",
+      "target_start_sec": 22.9,
+      "target_end_sec": 27.75,
+      "window_sec": 4.85,
+      "actual_dur_sec": 5.301,
+      "fits_window": false,
+      "file": "C:\\Users\\md_alamin\\Desktop\\DEV\\VIDEO PRODUCTION\\01_projects\\mode_c_hybrid\\20261220_pookie_mart_newborn_winter_care\\07_audio\\vo_generated\\S06.wav"
+    }
+  ]
+}

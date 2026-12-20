@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "states": [
+    "CREATED",
+    "INPUT_VALIDATED",
+    "ANALYZED",
+    "STORYBOARD_READY",
+    "APPROVAL_PENDING",
+    "APPROVED",
+    "TIMELINE_READY",
+    "EDITING",
+    "PREVIEW_READY",
+    "QC_RUNNING",
+    "QC_PASSED",
+    "FINAL_APPROVAL_PENDING",
+    "EXPORTED",
+    "FAILED"
+  ],
+  "required_fields": [
+    "project_id", "project_root", "mode", "platform_blueprint",
+    "current_state", "completed_stages", "approvals", "artifacts", "history", "errors"
+  ]
+}

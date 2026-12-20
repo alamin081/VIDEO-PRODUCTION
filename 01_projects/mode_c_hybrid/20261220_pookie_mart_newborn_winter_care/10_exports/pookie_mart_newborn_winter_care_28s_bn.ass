@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: HookNavy,Nirmala UI,40,&H004A2A1B,&H004A2A1B,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,0,0,5,195,195,0,1
+Style: StoryNavy,Nirmala UI,35,&H004A2A1B,&H004A2A1B,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,0,0,5,80,195,0,1
+Style: StoryNavySlim,Nirmala UI,32,&H004A2A1B,&H004A2A1B,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,0,0,5,80,195,0,1
+Style: AlertRed,Nirmala UI,33,&H0022227A,&H0022227A,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,0,0,5,80,195,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.60,HookNavy,,0,0,0,,{\pos(540,270)}শীতে নবজাতকের নিরাপদ যত্ন
+Dialogue: 0,0:00:00.00,0:00:04.65,StoryNavy,,0,0,0,,{\pos(540,1416)}শীতের যত্নে একটু সচেতনতা,\Nনবজাতকের নিরাপদ শৈশব।
+Dialogue: 0,0:00:04.85,0:00:09.10,StoryNavySlim,,0,0,0,,{\pos(482,1427)}নরম, স্তরে স্তরে পোশাক পরান।\Nবুক/ঘাড়ে উষ্ণতা দেখুন • ঘরে টুপি খুলে দিন।
+Dialogue: 0,0:00:09.30,0:00:13.55,StoryNavy,,0,0,0,,{\pos(482,1413)}চিত করে সমতল ও শক্ত বিছানায় শোয়ান।\Nবালিশ, পুতুল ও ঢিলেঢালা কম্বল নয়।
+Dialogue: 0,0:00:13.75,0:00:18.00,StoryNavy,,0,0,0,,{\pos(482,1413)}কুসুম গরম পানিতে সংক্ষিপ্ত গোসল।\Nদ্রুত শুকান • আগুন ও হিটার থেকে দূরে।
+Dialogue: 0,0:00:18.20,0:00:22.45,AlertRed,,0,0,0,,{\pos(482,1055)}বিপদসংকেত: ঠান্ডা শরীর, শ্বাসকষ্ট, নীলচে ঠোঁট,\Nখিঁচুনি বা ৩ মাসের নিচে জ্বর ≥ ৩৮°C হলে দ্রুত ডাক্তার।
