@@ -1,5 +1,0 @@
-[2026-12-20T15:18:54.958851+00:00] [INPUT_VALIDATED] Detected MODE_B (0 video, 3 image, 1 script).
-[2026-12-20T15:19:08.697631+00:00] [ANALYZED] Script (7 scenes) and media analysis completed.
-[2026-12-20T15:19:08.717137+00:00] [STORYBOARD_READY] Storyboard ready (7 shots; missing=0; low_conf=5).
-[2026-12-20T15:19:08.718357+00:00] [APPROVAL_PENDING] Awaiting human approval of storyboard & editing plan before editing/rendering.
-[2026-12-20T15:19:40.519573+00:00] [APPROVED] User approved 19-point production plan in chat
